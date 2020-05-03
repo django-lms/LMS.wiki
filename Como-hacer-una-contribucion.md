@@ -7,7 +7,7 @@ Hacer los aportes o tareas asignadas
 
 1. git remote add upstream https://github.com/django-lms/LMS.git
 2. git fetch upstream
-3. git merge upstream/develop master
+3. git merge upstream/develop develop
 
 ### Hacer el commit y push a su repositorio en github
 
